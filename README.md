@@ -24,6 +24,9 @@ La page de présentation est un seul fichier, `index.html`, sans dépendance ni 
 
 Pour la modifier, ouvre `index.html` : les textes des deux langues sont regroupés dans l'objet `T` du script, en bas du fichier.
 
+### Fait avec l'aide d'une IA
+Une grande partie du jeu (code, serveur, design des cartes, cette page) a été conçue et programmée par une IA, [Claude](https://www.anthropic.com/claude) d'Anthropic. Les idées et les décisions restent celles du créateur.
+
 ### Données et crédits
 - Données de jeux vidéo : [RAWG](https://rawg.io)
 - Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par [TMDB](https://www.themoviedb.org).
@@ -53,10 +56,12 @@ The presentation page is a single file, `index.html`, with no dependencies and n
 
 To edit it, open `index.html`: the texts for both languages are grouped in the `T` object of the script at the bottom of the file.
 
+### Built with the help of AI
+A large part of the game (code, server, card design, this page) was designed and programmed by an AI, [Claude](https://www.anthropic.com/claude) by Anthropic. The ideas and decisions remain the creator's.
+
 ### Data and credits
 - Video game data: [RAWG](https://rawg.io)
 - This product uses the TMDB API but is not endorsed or certified by [TMDB](https://www.themoviedb.org).
 - Music data: [Deezer](https://www.deezer.com)
 
 An independent, free, non-profit project. Names and images belong to their respective owners.
-"# rotation-tcg" 
