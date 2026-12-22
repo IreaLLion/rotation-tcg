@@ -13,7 +13,7 @@
 ### Le jeu en bref
 - **Boosters** : un booster gratuit toutes les 10 minutes (10 en réserve au maximum), 5 cartes par booster.
 - **Six raretés** (commune, peu commune, rare, épique, légendaire, mythique), de 1 à 5 étoiles, et des cartes **holo** (1 chance sur 50).
-- **Trois univers** dans un seul jeu : 🎵 Musique, 🎮 Jeux vidéo, 🎬 Films & séries. Chacun a ses genres, ses boosters, ses mini-jeux et un cadre de carte reconnaissable.
+- **Quatre univers** dans un seul jeu : 🎵 Musique, 🎮 Jeux vidéo, 🎬 Films & séries, 📚 Livres (en préparation). Chacun a ses genres, ses boosters, ses mini-jeux et un cadre de carte reconnaissable.
 - **Collection** : par artiste et album (ou studio et série, réalisateur et saga).
 - **Économie** : les doublons se revendent contre des pièces, qui servent à acheter des boosters.
 - **Communauté** : marché, échanges entre amis, chat, profils, classement, badges, bot Discord.
@@ -31,6 +31,7 @@ Une grande partie du jeu (code, serveur, design des cartes, cette page) a été 
 - Données de jeux vidéo : [RAWG](https://rawg.io)
 - Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par [TMDB](https://www.themoviedb.org).
 - Données musicales : [Deezer](https://www.deezer.com)
+- Données de livres : [Open Library](https://openlibrary.org)
 
 Projet indépendant, gratuit et sans but lucratif. Les noms et images appartiennent à leurs ayants droit.
 
@@ -45,7 +46,7 @@ Projet indépendant, gratuit et sans but lucratif. Les noms et images appartienn
 ### The game at a glance
 - **Boosters**: a free booster every 10 minutes (up to 10 stored), 5 cards per booster.
 - **Six rarities** (common, uncommon, rare, epic, legendary, mythic), 1 to 5 stars, and **holo** cards (1 in 50 chance).
-- **Three worlds** in one game: 🎵 Music, 🎮 Video games, 🎬 Movies & series. Each has its own genres, boosters, mini-games and a recognisable card frame.
+- **Four worlds** in one game: 🎵 Music, 🎮 Video games, 🎬 Movies & series, 📚 Books (in the works). Each has its own genres, boosters, mini-games and a recognisable card frame.
 - **Collection**: by artist and album (or studio and series, director and saga).
 - **Economy**: duplicates sell for coins, which buy more boosters.
 - **Community**: market, trades with friends, chat, profiles, leaderboard, badges, Discord bot.
@@ -63,5 +64,6 @@ A large part of the game (code, server, card design, this page) was designed and
 - Video game data: [RAWG](https://rawg.io)
 - This product uses the TMDB API but is not endorsed or certified by [TMDB](https://www.themoviedb.org).
 - Music data: [Deezer](https://www.deezer.com)
+- Book data: [Open Library](https://openlibrary.org)
 
 An independent, free, non-profit project. Names and images belong to their respective owners.
